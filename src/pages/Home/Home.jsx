@@ -1,5 +1,6 @@
 import { Link } from "react-router";
-import { EXPERIENCE, SKILLS, EDUCATION, CERTIFICATES, PRIMARY_SKILLS, selectedProjects } from "../../data/home";
+import { SKILLS, EDUCATION, CERTIFICATES, PRIMARY_SKILLS, selectedProjects } from "../../data/home";
+import { EXPERIENCE } from "../../data/experience";
 import EduCard from "../../components/EduCard";
 import photo from "../../assets/photo.png";
 import "./Home.css";
@@ -62,20 +63,23 @@ export default function Home() {
       <Section id="home-about" label="// about">
         <div className="home-prose">
           <p>
-            I develop desktop applications, API services, web applications, and mobile applications using modern
-            software development principles and technologies such as ASP.NET Core, Java Spring Boot, React.js,
-            React Native, RESTful APIs, SQL databases, and Docker. I also have a strong interest in Object-Oriented
-            Programming (OOP), layered architecture, and modern software development practices.
+            I'm a Full Stack Software Developer specializing in backend development, software architecture,
+            and building modern web and mobile applications. I have experience developing SaaS platforms,
+            fintech solutions, ERP systems, and RESTful APIs, with a focus on scalable architectures,
+            complex business logic, and reliable software solutions.
           </p>
           <p>
-            On the backend, I primarily focus on the .NET, ASP.NET Core, and Java Spring Boot ecosystems. On the
-            frontend, I work with React.js, Next.js, and Vite.js. I aim to build maintainable, scalable, and
-            well-structured software systems by applying architectural approaches and design patterns such as
-            layered architecture and CQRS.
+            I emphasize Object-Oriented Programming (OOP), SOLID principles, clean code, layered
+            architecture, CQRS, and design patterns to build maintainable and well-structured systems.
+            I also work with database design, authentication and authorization, caching, automated testing,
+            centralized logging, and containerized environments. Additionally, I have an interest in
+            AI-powered applications, including LLM integrations, multi-provider AI systems, vector databases,
+            and Retrieval-Augmented Generation (RAG).
           </p>
           <p>
-            I am always eager to learn new technologies, improve my skills, and develop effective solutions to
-            complex problems.
+            My primary technology stack includes .NET, Java, React, SQL, and Docker. I continuously
+            strive to improve my engineering skills, explore modern software development practices,
+            and develop effective solutions to complex technical challenges.
           </p>
         </div>
       </Section>
@@ -86,7 +90,9 @@ export default function Home() {
           {EXPERIENCE.map((job) => (
             <li className="home-log-entry" key={job.role + job.org}>
               <div className="home-log-meta">
-                <span className="home-log-status">completed</span>
+                <span className={`home-log-status${job.status === "active" ? " is-active" : ""}`}>
+                  {job.status}
+                </span>
                 {job.period}
               </div>
               <h3 className="home-log-role">{job.role}</h3>

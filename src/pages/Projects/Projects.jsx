@@ -4,7 +4,7 @@ import ProjectCard from "../../components/ProjectCard";
 import LanguageList from "../../components/LanguageList";
 import "./Projects.css";
 
-const PREVIEW_COUNT = 4;
+const PREVIEW_COUNT = 6;
 
 // Veri statik olduğu için component dışında bir kez hesaplanıyor
 const availableLanguages = [...new Set(completedProjects.flatMap((p) => p.languages))].sort();
@@ -31,7 +31,7 @@ export default function Projects() {
   };
 
   return (
-    <main>
+    <main className="project-main-page">
       <div className="page-head">
         <span className="eyebrow">selected work</span>
         <h1>Projects</h1>

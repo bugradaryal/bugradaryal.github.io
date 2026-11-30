@@ -26,7 +26,7 @@ export default function Contact() {
             </a>,
           </p>
           <p className="line">&nbsp;&nbsp;"phone": <span className="out">"+90 531 337 5881"</span>,</p>
-          <p className="line">&nbsp;&nbsp;"location": <span className="out">"Tekirdağ / Türkiye"</span>,</p>
+          <p className="line">&nbsp;&nbsp;"location": <span className="out">"Tekirdağ, Çorlu / Türkiye"</span>,</p>
           <p className="line">
             &nbsp;&nbsp;"github":{" "}
             <a href="https://github.com/bugradaryal" target="_blank" rel="noopener" className="out contact-link">
