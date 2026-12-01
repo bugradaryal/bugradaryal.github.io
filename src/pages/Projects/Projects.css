@@ -22,7 +22,7 @@
   content: "";
   pointer-events: none;
   background: linear-gradient(to bottom, #0a0d1200, var(--bg));
-  height: 7rem;
+  height: 6rem;
   position: absolute;
   bottom: 0;
   left: 0;

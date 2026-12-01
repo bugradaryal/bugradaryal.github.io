@@ -32,7 +32,7 @@ export const PRIMARY_SKILLS = [
 export const SKILLS = [
   { label: "Backend", items: ["C#", "ASP.NET Core", "Java", "EntityFramework Core", "Spring Boot", "Spring Web"] },
   { label: "Frontend", items: ["React.js", "Next.js", "Angular.js", "JavaScript", "TypeScript", "HTML", "CSS"] },
-  { label: "Databases", items: ["MSSQL", "MySQL", "PostgreSQL", "SQLLite"] },
+  { label: "Databases", items: ["MSSQL", "MySQL", "PostgreSQL", "SQLite"] },
   { label: "DevOps & Tools", items: ["Git", "Docker", "Elasticsearch", "Redis", "Azure"] },
   { label: "Libraries", items: ["AutoMapper", "FluentValidation", "JWT", "ASP.NET Identity", "Hangfire", "MailKit", "MediatR", "Serilog", "SignalR", "Hibernate"] },
 ];
