@@ -59,6 +59,25 @@ export const EDUCATION = [
   },
 ];
  
+export const COMPETITIONS_AND_COMMUNITY = [
+  {
+    category: "Hackathon",
+    title: "PayPal AI Hackathon",
+    description: "Built PayPal Revenue Intelligence (PRI), an AI-powered fintech platform focused on revenue recovery and AI cost intelligence, during an intense five-day sprint.",
+    metric: "Ranking: announced soon",
+    date: "NOV 2026",
+    href: "https://devpost.com/software/pri-paypal-revenue-intelligence?ref_content=user-portfolio&ref_feature=in_progress",
+    actionLabel: "View on hackathon",
+  },
+  {
+    category: "Google Developer Group",
+    title: "GDG Istanbul",
+    description: "Member of a developer community centered on software engineering, participating as an attendee in technical talks on AI, cloud, web, mobile, and backend development at DevFest Istanbul.",
+    date: "OCT 2025 - Present",
+    status: "Joined",
+  },
+];
+
 // Sertifikalar ve kurslar. Yeni kayıt eklemek için sadece bir satır yaz.
 // Devam eden için: status: "In progress" ekle, bitince sil.
 export const CERTIFICATES = [

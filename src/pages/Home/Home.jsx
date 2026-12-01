@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { SKILLS, EDUCATION, CERTIFICATES, PRIMARY_SKILLS, selectedProjects } from "../../data/home";
+import { SKILLS, EDUCATION, COMPETITIONS_AND_COMMUNITY, CERTIFICATES, PRIMARY_SKILLS, selectedProjects } from "../../data/home";
 import { EXPERIENCE } from "../../data/experience";
 import EduCard from "../../components/EduCard";
 import photo from "../../assets/photo.png";
@@ -151,6 +151,38 @@ export default function Home() {
       <Section id="home-education" label="// education">
         <div className="home-edu-grid">
           {EDUCATION.map((item) => <EduCard item={item} key={item.title} />)}
+        </div>
+      </Section>
+
+      {/* ---------- Competitions & community ---------- */}
+      <Section id="home-competitions-community" label="// competitions & community">
+        <div className="home-activities">
+          {COMPETITIONS_AND_COMMUNITY.map((item) => (
+            <article className="home-activity-card" key={item.title}>
+              <div className="home-activity-info">
+                <div className="home-activity-top">
+                  <span className="home-activity-category">{item.category}</span>
+                  {item.date && <span className="home-activity-date">{item.date}</span>}
+                </div>
+                <div>
+                  <h3 className="home-activity-title">{item.title}</h3>
+                  <p className="home-activity-description">{item.description}</p>
+                </div>
+              </div>
+              <div className="home-activity-footer">
+                {item.metric && <span className="home-activity-metric">{item.metric}</span>}
+                {item.href ? (
+                  <a className="home-activity-link" href={item.href} target="_blank" rel="noreferrer">
+                    {item.actionLabel} <span aria-hidden="true">↗</span>
+                  </a>
+                ) : (
+                  <span className="home-activity-status">
+                    {item.status}
+                  </span>
+                )}
+              </div>
+            </article>
+          ))}
         </div>
       </Section>
 
